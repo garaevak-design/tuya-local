@@ -1155,6 +1155,7 @@ of device.
 - Tefal X-plorer serie 75 animal vacuum
 - Tesvor S6 vacuum cleaner with mop
 - TTEC Robi Pro vacuum cleaner
+- Tuvio TR10MLCW vacuum cleaner
 - Ultenic T10 vacuum cleaner
 - Zedar R600 vacuum cleaner
 
